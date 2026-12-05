@@ -1,4 +1,4 @@
 {
- "data": "{\"k\":\"livetik-kendali\",\"seq\":37,\"at\":1796444725767,\"revoked\":[{\"id\":\"LT-0002\",\"why\":\"\"},{\"id\":\"LT-0001\",\"why\":\"\"},{\"id\":\"LT-0004\",\"why\":\"\"}],\"min\":\"\",\"update\":{\"version\":\"0.5.11\",\"url\":\"https://github.com/alfatih2419/livetik-release/releases/download/v0.5.11/LiveTik-Interactive-update-0.5.11.zip\",\"sha256\":\"181d168fcb812252b3a6568892acdf7d3cc45938a56e6c5ff4b2b5a67e1fee70\",\"size\":10489262,\"notes\":\"\"},\"msg\":null,\"grace\":24}",
- "sig": "Gs7-Er-7sjaeDhfEJ0X0-O3NkAFrkRmadivf2JgbrO5R9_GXkF9lscEWLk8ESMayifQHOJeo9Zj5_HdDRRHeAw"
+ "data": "{\"k\":\"livetik-kendali\",\"seq\":38,\"at\":1796473879821,\"revoked\":[{\"id\":\"LT-0002\",\"why\":\"\"},{\"id\":\"LT-0001\",\"why\":\"\"},{\"id\":\"LT-0004\",\"why\":\"\"}],\"min\":\"\",\"update\":{\"version\":\"0.5.12\",\"url\":\"https://github.com/alfatih2419/livetik-release/releases/download/v0.5.12/LiveTik-Interactive-update-0.5.12.zip\",\"sha256\":\"6a0e70e7d22d2a3b2a19c2cdb65181ef6fe8efb24922ec2e2b6d92f353f74c2d\",\"size\":18125213,\"notes\":\"\"},\"msg\":null,\"grace\":24}",
+ "sig": "XcsO-ltdGXPUExmeiV3WiptdSegBuY_zXNk8MDe_li-xNz-g70VDRkeFdUpuwvcDqpWn2-xZrs3VbFbHzj9KDg"
 }
