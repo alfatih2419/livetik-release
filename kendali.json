@@ -1,4 +1,4 @@
 {
- "data": "{\"k\":\"livetik-kendali\",\"seq\":43,\"at\":1796534336621,\"revoked\":[{\"id\":\"LT-0002\",\"why\":\"\"},{\"id\":\"LT-0001\",\"why\":\"\"},{\"id\":\"LT-0004\",\"why\":\"\"}],\"min\":\"\",\"update\":null,\"msg\":null,\"grace\":24}",
- "sig": "iW3CZ5xcCeeQg4UX_iHLRc4FyTI3q5ZsZrbG13EdS97bssgqlGc3_wntlBgVrp4fqCZKAY23iK7bdbKzFFBvBg"
+ "data": "{\"k\":\"livetik-kendali\",\"seq\":44,\"at\":1796534444744,\"revoked\":[{\"id\":\"LT-0002\",\"why\":\"\"},{\"id\":\"LT-0001\",\"why\":\"\"},{\"id\":\"LT-0004\",\"why\":\"\"}],\"min\":\"\",\"update\":{\"version\":\"0.5.13\",\"url\":\"https://github.com/alfatih2419/livetik-release/releases/download/v0.5.13/LiveTik-Interactive-update-0.5.13.zip\",\"sha256\":\"670d01cbf459c07a2fea60d7f64ce5b7e1dd0a7780b997745eaa6d090310d604\",\"size\":10516214,\"notes\":\"\"},\"msg\":null,\"grace\":24}",
+ "sig": "51Gh2PnZs5TNncGchD0821zZTXOdWYd0MslT7MRFYeNXqtLeQ-LjeiU4d1z8Yapxl1Mg3cynp2hJXyfw93A9Bg"
 }
