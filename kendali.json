@@ -1,4 +1,4 @@
 {
- "data": "{\"k\":\"livetik-kendali\",\"seq\":42,\"at\":1796515395587,\"revoked\":[{\"id\":\"LT-0002\",\"why\":\"\"},{\"id\":\"LT-0001\",\"why\":\"\"},{\"id\":\"LT-0004\",\"why\":\"\"}],\"min\":\"\",\"update\":{\"version\":\"0.5.13\",\"url\":\"https://github.com/alfatih2419/livetik-release/releases/download/v0.5.13/LiveTik-Interactive-update-0.5.13.zip\",\"sha256\":\"e6d44da575ddcf41dcc4eb09f0ed4b9342fa71958631f1e782d0faeaee66346f\",\"size\":10516447,\"notes\":\"Webhook sederhana cukup dengan URL. Data event dikirim otomatis lewat POST Form dan pengaturan Lanjutan tersedia.\\nPerbaikan posisi Card Grid dan Top Strip serta urutan Side Cards di Reaction List.\\nGift Gallery menandai gift yang sudah dipakai dan Reactions memiliki sakelar Semua reaksi.\\nFoto profil mengikuti cache browser.\"},\"msg\":null,\"grace\":24}",
- "sig": "xcnoj0YxEekoOh6OuawU-lZjEQkSzQsOTTTUUzJjP8pT4gh5Zb4Ky2YOth7_zIKTeQ-cawhwRiUS62Ba1jpuDQ"
+ "data": "{\"k\":\"livetik-kendali\",\"seq\":43,\"at\":1796534336621,\"revoked\":[{\"id\":\"LT-0002\",\"why\":\"\"},{\"id\":\"LT-0001\",\"why\":\"\"},{\"id\":\"LT-0004\",\"why\":\"\"}],\"min\":\"\",\"update\":null,\"msg\":null,\"grace\":24}",
+ "sig": "iW3CZ5xcCeeQg4UX_iHLRc4FyTI3q5ZsZrbG13EdS97bssgqlGc3_wntlBgVrp4fqCZKAY23iK7bdbKzFFBvBg"
 }
